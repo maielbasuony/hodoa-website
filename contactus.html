@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="hodoastyle.css">
+    
+</head>
+<body>
+   <div class="form_parent">
+     <header>
+      
+        <nav>
+           <div class="logo">
+               <!--<img src="c:\Users\target\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\4f0aea81-0d12-46d6-a7f8-425eb9600de8.webp">-->
+               <img src="hoodoa_photos/اللوجو.png">
+               <h1><a href="">هدوء</a></h1>
+            </div>
+           
+         <ul class="main">
+           <li><a href="home.html">الرئيسية</a></li> 
+           <li><a href="blogs.html">مقالات</a></li> 
+           <li><a href="supportservices.html">خدمات الدعم</a></li> 
+           <li><a href="aboutus.html">عنا</a></li> 
+           <li><a href="contactus.html">تواصل معنا</a></li> 
+                   <!-- <li><a href="dashboard.html">لوحة المتابعة</a></li> --> 
+           
+         </ul>
+
+                <button id="open_btn">☰</button>
+                <ul id="side_bar">
+                 <li><a href="home.html">الرئيسية</a></li>
+                 <li id="special_li">
+                  <div>
+                    <a href="blogs.html">مقالات </a>
+                    <button id="blogs_btn">▼</button>
+                  </div>
+                  <ul id="second_dropdown">
+                    <li><a href="#informational_blogs">مقالات علمية🧠(للتثقيف) </a></li> 
+                    <li><a href="#practicle_blogs">مقالات عملية📝(للتدريب) </a></li>
+                    <li><a href="#emotinal_blogs">مقالات ملهمة💌(للتهوين)</a></li>         
+                  </ul>
+                 </li>
+                 <li><a href="supportservices.html">خدمات الدعم</a></li>
+                 <li><a href="aboutus.html">عنا</a> </li>
+                 <li><a href="contactus.html">تواصل معنا</a></li>
+                 <div class="sidebar_btns">
+                    <button id="dark_mood" >🌙 / ☀️</button> 
+                    <button id="login_btn">log in</button>
+                    <button id="signin_btn">sign in</button>
+                </div>      
+                </ul>
+                 <button id="side_bar_btn2">☰</button>
+        </nav>   
+    </header>
+
+   
+    <section>
+      <article>
+        <h2>📩 تواصل معنا</h2>
+        <p>نحن هنا من أجلك 🩵</p>
+        <p>سواء كان لديك سؤال، اقتراح، أو حتى مجرد رغبة في الحديث، يسعدنا أن نكون إلى جوارك. تواصلك معنا هو الخطوة الأولى نحو الدعم الذي تستحقه."</p>
+       </article> 
+    </section>
+
+    <form id="myform" action="server.php" method="POST">
+       <div class="form_item">
+          <h4>💬 نحن هنا من أجلك، اترك رسالتك وسنرد عليك سريعًا</h4>
+       </div>
+
+      <div class="form_item">
+          <label for="name">الاسم</label>
+          <input type="text" id="name" name="name" required placeholder="أدخل اسمك بالكامل">
+      </div>
+
+      <div class="form_item">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" required placeholder="أدخل عنوان بريدك الالكتروني">
+      </div>
+
+      <div class="form_item">
+          <label for="topic">الموضوع</label>
+          <input type="text" id="topic" name="topic" required placeholder="ما الموضوع الذي تريد الاستفسار عنه؟">
+      </div>
+
+       
+      <div class="form_item  radio_parent">
+         <label>نوع الرسالة</label>
+         
+        <div class="radio_child">
+         <div class="radio_item">
+            <label for="complains">شكوي</label>
+            <input type="radio" id="complains" name="massage_type">
+         </div>
+
+         <div class="radio_item">
+            <label for="suggstions">اقتراح</label>
+            <input type="radio" id="suggstions" name="massage_type">
+         </div>
+
+         <div class="radio_item">
+            <label for="support">استفسار</label>
+            <input type="radio" id="support" name="massage_type">
+         </div>
+         </div>
+         
+      </div>
+      
+      <div class="form_item">
+          <label for="massage">الرسالة</label>
+          <textarea id="massage" name="massage" required placeholder="الوصف..." ></textarea>
+      </div>
+
+       <div class="form_item">
+          <button id="formbtn" type="submit">إرسال</button>
+      </div>
+    </form>
+    
+
+
+    <footer>
+                 <ul>
+                    <li><a href="#informational_blogs">مقالات علمية🧠(للتثقيف) </a></li>
+                    <li><a href="#practicle_blogs">مقالات عملية📝(للتدريب) </a></li>
+                    <li><a href="#emotinal_blogs">مقالات ملهمة💌(للتهوين)</a></li>
+                 </ul>
+                 <div class="logo">
+                    <img src="hoodoa_photos/اللوجو.png">
+                    <h1><a href="">هدوء</a></h1>
+                </div>
+
+                  <ul>
+                    <li><a href="home.html">الرئيسية</a></li>
+                    <li><a href="blogs.html">مقالات</a></li>
+                    <li><a href="supportservices.html">خدمات الدعم</a></li>
+                    <li><a href="aboutus.html">عنا</a> </li>
+                    <li><a href="contactus.html">تواصل معنا</a></li>
+                            <!-- <li><a href="dashboard.html">لوحة المتابعة</a></li> -->
+                   </ul>
+    </footer>
+   </div>
+   
+   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   <script src="script.js"></script>  
+</body>
+</html>
